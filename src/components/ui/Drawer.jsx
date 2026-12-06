@@ -24,7 +24,7 @@ export default function Drawer({ title, onClose, children, footer, closeLabel = 
         className="absolute inset-y-0 right-0 flex w-full max-w-md flex-col bg-blush shadow-2xl"
       >
         <header className="flex items-center justify-between border-b border-jpurple/10 bg-white/70 px-5 py-4 backdrop-blur">
-          <h2 className="font-display text-xl font-semibold text-plum">{title}</h2>
+          <h2 className="font-display text-xl font-semibold text-jpurple">{title}</h2>
           <button
             type="button"
             onClick={onClose}

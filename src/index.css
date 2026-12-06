@@ -8,19 +8,24 @@
   --color-jpink: #ff6fb5;
   --color-jpurple: #8e44ad;
   --color-plum: #4a1a5c;
+  --color-jpurple-deep: #6c2a8c;
   --color-whatsapp: #25d366;
 
   --font-sans: 'Poppins', 'Noto Sans Tamil', ui-sans-serif, system-ui, sans-serif;
   --font-display: 'Playfair Display', 'Noto Sans Tamil', Georgia, serif;
   --font-script: 'Great Vibes', cursive;
 
-  --shadow-soft: 0 12px 30px -14px rgb(255 111 181 / 0.45);
+  --shadow-soft: 0 12px 30px -14px rgb(142 68 173 / 0.45);
   --shadow-glow: 0 18px 44px -16px rgb(142 68 173 / 0.55);
 }
 
 /* Signature gradient */
 @utility bg-jc-gradient {
   background-image: linear-gradient(135deg, #ff6fb5, #8e44ad);
+}
+/* Purple buttons, badges and highlights */
+@utility bg-jc-purple {
+  background-image: linear-gradient(135deg, #a052cc, #6c2a8c);
 }
 @utility text-jc-gradient {
   background-image: linear-gradient(135deg, #ff6fb5, #8e44ad);

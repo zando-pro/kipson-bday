@@ -75,7 +75,7 @@ export default function CustomOrder() {
                 transition={{ delay: i * 0.12 }}
                 className="flex items-center gap-4"
               >
-                <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-jc-gradient font-display text-lg font-semibold text-white shadow-soft">
+                <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-jc-purple font-display text-lg font-semibold text-white shadow-soft">
                   {i + 1}
                 </span>
                 <span className="font-medium text-plum/85">{s}</span>
@@ -97,7 +97,7 @@ export default function CustomOrder() {
             <span className="grid h-10 w-10 place-items-center rounded-xl bg-lavender text-jpurple">
               <Gift className="h-5 w-5" />
             </span>
-            <p className="font-display text-xl font-semibold">{t('nav.custom')}</p>
+            <p className="font-display text-xl font-semibold text-jpurple">{t('nav.custom')}</p>
           </div>
 
           <div className="grid gap-4 sm:grid-cols-2">
@@ -179,7 +179,7 @@ export default function CustomOrder() {
           <motion.button
             type="submit"
             whileTap={{ scale: 0.98 }}
-            className="flex w-full items-center justify-center gap-2 rounded-full bg-whatsapp py-3.5 font-semibold text-white shadow-[0_14px_30px_-12px_rgba(37,211,102,0.7)]"
+            className="flex w-full items-center justify-center gap-2 rounded-full bg-jc-purple py-3.5 font-semibold text-white shadow-glow"
           >
             <WhatsAppIcon /> {t('custom.send')}
           </motion.button>

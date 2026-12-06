@@ -4,7 +4,7 @@ export const inputCls = (hasError) =>
   `w-full rounded-xl border bg-white px-4 py-3 text-[15px] text-plum placeholder:text-plum/40 outline-none transition focus:ring-4 ${
     hasError
       ? 'border-rose-400 focus:border-rose-400 focus:ring-rose-100'
-      : 'border-jpurple/15 focus:border-jpink focus:ring-jpink/15'
+      : 'border-jpurple/15 focus:border-jpurple focus:ring-jpurple/15'
   }`;
 
 /** Label + input + friendly error message. */

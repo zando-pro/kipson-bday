@@ -29,7 +29,7 @@ export default function WishlistDrawer() {
           <div className="mb-4 grid h-20 w-20 place-items-center rounded-full bg-lavender">
             <Heart className="h-9 w-9 text-jpink" />
           </div>
-          <p className="font-display text-xl font-semibold">{t('wishlist.empty')}</p>
+          <p className="font-display text-xl font-semibold text-jpurple">{t('wishlist.empty')}</p>
           <p className="mt-1 text-plum/60">{t('wishlist.emptySub')}</p>
         </div>
       ) : (
@@ -51,7 +51,7 @@ export default function WishlistDrawer() {
                   <button
                     type="button"
                     onClick={() => view(p.id)}
-                    className="text-left font-semibold leading-snug text-plum hover:text-jpurple"
+                    className="text-left font-semibold leading-snug text-jpurple hover:text-jpurple-deep"
                   >
                     {loc(p.name)}
                   </button>
@@ -61,7 +61,7 @@ export default function WishlistDrawer() {
                       type="button"
                       onClick={() => add(p)}
                       disabled={!p.inStock}
-                      className="inline-flex items-center gap-1.5 rounded-full bg-jc-gradient px-3.5 py-1.5 text-xs font-semibold text-white disabled:bg-none disabled:bg-plum/20 disabled:text-plum/60"
+                      className="inline-flex items-center gap-1.5 rounded-full bg-jc-purple px-3.5 py-1.5 text-xs font-semibold text-white disabled:bg-none disabled:bg-plum/20 disabled:text-plum/60"
                     >
                       <ShoppingBag className="h-3.5 w-3.5" />
                       {p.inStock ? t('product.addToCart') : t('badge.outOfStock')}

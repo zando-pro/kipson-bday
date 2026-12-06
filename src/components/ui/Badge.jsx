@@ -7,7 +7,7 @@ export default function Badge({ product, className = '' }) {
   if (!type) return null;
 
   const styles = {
-    bestseller: 'bg-jc-gradient text-white',
+    bestseller: 'bg-jc-purple text-white',
     new: 'bg-white text-jpurple ring-1 ring-jpurple/20',
     outOfStock: 'bg-plum/80 text-white',
   };

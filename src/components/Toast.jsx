@@ -17,7 +17,7 @@ export default function Toast() {
             transition={{ type: 'spring', stiffness: 400, damping: 28 }}
             className="pointer-events-auto flex max-w-sm items-center gap-3 rounded-full bg-plum px-4 py-3 text-sm font-medium text-white shadow-glow"
           >
-            <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-jc-gradient">
+            <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-jc-purple">
               {toast.icon === 'heart' ? (
                 <motion.span animate={{ scale: [1, 1.35, 1] }} transition={{ duration: 0.5 }}>
                   <Heart className="h-4 w-4 fill-white" />

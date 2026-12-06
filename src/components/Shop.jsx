@@ -56,7 +56,7 @@ export default function Shop() {
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder={t('shop.search')}
-              className="w-full rounded-full border border-jpurple/10 bg-white py-3 pl-11 pr-10 text-[15px] text-plum shadow-sm outline-none transition placeholder:text-plum/40 focus:border-jpink focus:ring-4 focus:ring-jpink/15"
+              className="w-full rounded-full border border-jpurple/10 bg-white py-3 pl-11 pr-10 text-[15px] text-plum shadow-sm outline-none transition placeholder:text-plum/40 focus:border-jpurple focus:ring-4 focus:ring-jpurple/15"
             />
             {query && (
               <button
@@ -75,7 +75,7 @@ export default function Shop() {
             <select
               value={sort}
               onChange={(e) => setSort(e.target.value)}
-              className="w-full cursor-pointer appearance-none rounded-full border border-jpurple/10 bg-white py-3 pl-11 pr-8 text-[15px] text-plum shadow-sm outline-none focus:border-jpink focus:ring-4 focus:ring-jpink/15"
+              className="w-full cursor-pointer appearance-none rounded-full border border-jpurple/10 bg-white py-3 pl-11 pr-8 text-[15px] text-plum shadow-sm outline-none focus:border-jpurple focus:ring-4 focus:ring-jpurple/15"
             >
               {SORTS.map((s) => (
                 <option key={s.id} value={s.id}>
@@ -104,7 +104,7 @@ export default function Shop() {
                 {active && (
                   <motion.span
                     layoutId="chip-pill"
-                    className="absolute inset-0 rounded-full bg-jc-gradient shadow-soft"
+                    className="absolute inset-0 rounded-full bg-jc-purple shadow-soft"
                     transition={{ type: 'spring', stiffness: 400, damping: 32 }}
                   />
                 )}
@@ -136,7 +136,7 @@ export default function Shop() {
                   setQuery('');
                   setCategory('all');
                 }}
-                className="mt-4 rounded-full bg-jc-gradient px-5 py-2.5 text-sm font-semibold text-white shadow-soft"
+                className="mt-4 rounded-full bg-jc-purple px-5 py-2.5 text-sm font-semibold text-white shadow-soft"
               >
                 {t('shop.clear')}
               </button>

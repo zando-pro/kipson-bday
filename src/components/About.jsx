@@ -20,7 +20,7 @@ export default function About() {
           transition={{ duration: 0.7 }}
           className="relative mx-auto w-full max-w-md"
         >
-          <div className="absolute -inset-3 rotate-[-3deg] rounded-[2rem] bg-jc-gradient opacity-80" />
+          <div className="absolute -inset-3 rotate-[-3deg] rounded-[2rem] bg-jc-purple opacity-80" />
           <SmartImage
             src={aboutImage}
             alt={t('about.imageAlt')}
@@ -38,8 +38,8 @@ export default function About() {
           viewport={{ once: true, margin: '-60px' }}
           transition={{ duration: 0.7 }}
         >
-          <p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-jpink">{t('about.eyebrow')}</p>
-          <h2 className="font-display text-3xl font-semibold leading-tight sm:text-4xl">{t('about.title')}</h2>
+          <p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-jpurple/80">{t('about.eyebrow')}</p>
+          <h2 className="font-display text-3xl font-semibold leading-tight text-jpurple sm:text-4xl">{t('about.title')}</h2>
           <p className="mt-5 leading-relaxed text-plum/75">{t('about.p1')}</p>
           <p className="mt-4 leading-relaxed text-plum/75">{t('about.p2')}</p>
           <p className="mt-6 font-script text-3xl text-jpurple">— {t('about.sig')}</p>
@@ -49,7 +49,7 @@ export default function About() {
               const Icon = ICONS[i] || HandHeart;
               return (
                 <li key={p} className="flex items-center gap-2 rounded-2xl bg-white px-4 py-3 text-sm font-medium shadow-sm">
-                  <Icon className="h-4 w-4 shrink-0 text-jpink" /> {p}
+                  <Icon className="h-4 w-4 shrink-0 text-jpurple" /> {p}
                 </li>
               );
             })}

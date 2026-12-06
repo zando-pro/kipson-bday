@@ -136,10 +136,10 @@ export default function ProductModal({ product }) {
         </div>
 
         <div className="flex flex-col p-5 sm:p-7 md:max-h-[92vh] md:overflow-y-auto">
-          <p className="text-xs font-semibold uppercase tracking-wider text-jpink">
+          <p className="text-xs font-semibold uppercase tracking-wider text-jpurple/70">
             {t(`categories.${product.category}`)}
           </p>
-          <h2 className="mt-1 pr-8 font-display text-2xl font-semibold leading-tight text-plum sm:text-3xl">
+          <h2 className="mt-1 pr-8 font-display text-2xl font-semibold leading-tight text-jpurple sm:text-3xl">
             {loc(product.name)}
           </h2>
           <p className="mt-2 text-2xl font-bold text-jpurple">{formatPrice(product.price)}</p>
@@ -164,7 +164,7 @@ export default function ProductModal({ product }) {
                       aria-pressed={active}
                       className={`flex items-center gap-2 rounded-full border px-3 py-1.5 text-sm transition ${
                         active
-                          ? 'border-jpink bg-jpink/10 text-plum ring-2 ring-jpink/30'
+                          ? 'border-jpurple bg-jpurple/10 text-plum ring-2 ring-jpurple/30'
                           : 'border-jpurple/15 text-plum/80 hover:border-jpink/50'
                       }`}
                     >
@@ -234,7 +234,7 @@ export default function ProductModal({ product }) {
               whileTap={{ scale: 0.97 }}
               onClick={onAdd}
               disabled={!product.inStock}
-              className="flex h-12 flex-1 items-center justify-center gap-2 rounded-full bg-jc-gradient font-semibold text-white shadow-glow transition disabled:cursor-not-allowed disabled:bg-none disabled:bg-plum/20 disabled:text-plum/60 disabled:shadow-none"
+              className="flex h-12 flex-1 items-center justify-center gap-2 rounded-full bg-jc-purple font-semibold text-white shadow-glow transition disabled:cursor-not-allowed disabled:bg-none disabled:bg-plum/20 disabled:text-plum/60 disabled:shadow-none"
             >
               <ShoppingBag className="h-5 w-5" />
               {product.inStock

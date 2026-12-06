@@ -22,7 +22,7 @@ export default function TrustStrip() {
       >
         {ITEMS.map(({ icon: Icon, key }) => (
           <li key={key} className="flex items-center gap-3">
-            <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-jc-gradient text-white shadow-soft">
+            <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-jc-purple text-white shadow-soft">
               <Icon className="h-5 w-5" />
             </span>
             <span className="text-sm font-semibold leading-snug text-plum">{t(key)}</span>

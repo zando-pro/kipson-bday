@@ -63,7 +63,7 @@ export default function Testimonials() {
                   “{r.text}”
                 </blockquote>
                 <figcaption className="mt-6 flex items-center gap-3">
-                  <span className="grid h-11 w-11 place-items-center rounded-full bg-jc-gradient font-semibold text-white">
+                  <span className="grid h-11 w-11 place-items-center rounded-full bg-jc-purple font-semibold text-white">
                     {r.name.charAt(0)}
                   </span>
                   <span>
@@ -92,7 +92,7 @@ export default function Testimonials() {
                   onClick={() => setState([i, i > index ? 1 : -1])}
                   aria-label={`${i + 1} / ${count}`}
                   aria-current={i === index}
-                  className={`h-2 rounded-full transition-all ${i === index ? 'w-6 bg-jc-gradient' : 'w-2 bg-jpurple/20'}`}
+                  className={`h-2 rounded-full transition-all ${i === index ? 'w-6 bg-jc-purple' : 'w-2 bg-jpurple/20'}`}
                 />
               ))}
             </div>

@@ -41,12 +41,12 @@ function CartItems({ onBrowse }) {
         <div className="mb-4 grid h-20 w-20 place-items-center rounded-full bg-lavender">
           <ShoppingBag className="h-9 w-9 text-jpurple" />
         </div>
-        <p className="font-display text-xl font-semibold">{t('cart.empty')}</p>
+        <p className="font-display text-xl font-semibold text-jpurple">{t('cart.empty')}</p>
         <p className="mt-1 text-plum/60">{t('cart.emptySub')}</p>
         <button
           type="button"
           onClick={onBrowse}
-          className="mt-6 rounded-full bg-jc-gradient px-6 py-3 font-semibold text-white shadow-soft"
+          className="mt-6 rounded-full bg-jc-purple px-6 py-3 font-semibold text-white shadow-soft"
         >
           {t('cart.browse')}
         </button>
@@ -73,7 +73,7 @@ function CartItems({ onBrowse }) {
             />
             <div className="min-w-0 flex-1">
               <div className="flex items-start justify-between gap-2">
-                <p className="font-semibold leading-snug text-plum">{loc(line.product.name)}</p>
+                <p className="font-semibold leading-snug text-jpurple">{loc(line.product.name)}</p>
                 <button
                   type="button"
                   onClick={() => removeFromCart(line.key)}
@@ -256,11 +256,11 @@ function ThankYou({ order, onDone }) {
         initial={{ scale: 0, rotate: -30 }}
         animate={{ scale: 1, rotate: 0 }}
         transition={{ type: 'spring', stiffness: 260, damping: 16 }}
-        className="mb-6 grid h-24 w-24 place-items-center rounded-full bg-jc-gradient text-white shadow-glow"
+        className="mb-6 grid h-24 w-24 place-items-center rounded-full bg-jc-purple text-white shadow-glow"
       >
         <Check className="h-12 w-12" strokeWidth={3} />
       </motion.div>
-      <h3 className="font-display text-3xl font-semibold">{t('thanks.title')}</h3>
+      <h3 className="font-display text-3xl font-semibold text-jpurple">{t('thanks.title')}</h3>
       <p className="mt-3 max-w-sm text-plum/70">{t('thanks.sub')}</p>
 
       <div className="mt-6 w-full rounded-2xl bg-white p-5 shadow-soft">
@@ -290,7 +290,7 @@ function ThankYou({ order, onDone }) {
       <button
         type="button"
         onClick={onDone}
-        className="mt-8 w-full rounded-full bg-jc-gradient py-3.5 font-semibold text-white shadow-glow"
+        className="mt-8 w-full rounded-full bg-jc-purple py-3.5 font-semibold text-white shadow-glow"
       >
         {t('thanks.done')}
       </button>
@@ -375,7 +375,7 @@ export default function CartDrawer() {
           type="button"
           whileTap={{ scale: 0.98 }}
           onClick={() => setStep('checkout')}
-          className="w-full rounded-full bg-jc-gradient py-3.5 font-semibold text-white shadow-glow"
+          className="w-full rounded-full bg-jc-purple py-3.5 font-semibold text-white shadow-glow"
         >
           {t('cart.checkout')}
         </motion.button>
@@ -393,7 +393,7 @@ export default function CartDrawer() {
           type="button"
           whileTap={{ scale: 0.98 }}
           onClick={placeOrder}
-          className="flex w-full items-center justify-center gap-2 rounded-full bg-whatsapp py-3.5 font-semibold text-white shadow-[0_14px_30px_-12px_rgba(37,211,102,0.7)]"
+          className="flex w-full items-center justify-center gap-2 rounded-full bg-jc-purple py-3.5 font-semibold text-white shadow-glow"
         >
           <WhatsAppIcon /> {t('checkout.place')}
         </motion.button>

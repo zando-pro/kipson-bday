@@ -36,7 +36,7 @@ function LangToggle({ className = '' }) {
           {lang === code && (
             <motion.span
               layoutId="lang-pill"
-              className="absolute inset-0 rounded-full bg-jc-gradient shadow-soft"
+              className="absolute inset-0 rounded-full bg-jc-purple shadow-soft"
               transition={{ type: 'spring', stiffness: 400, damping: 30 }}
             />
           )}
@@ -55,7 +55,7 @@ function CountBadge({ count }) {
       initial={{ scale: 0.4 }}
       animate={{ scale: 1 }}
       transition={{ type: 'spring', stiffness: 500, damping: 15 }}
-      className="absolute -right-1 -top-1 grid h-5 min-w-5 place-items-center rounded-full bg-jc-gradient px-1 text-[10px] font-bold text-white ring-2 ring-white"
+      className="absolute -right-1 -top-1 grid h-5 min-w-5 place-items-center rounded-full bg-jc-purple px-1 text-[10px] font-bold text-white ring-2 ring-white"
     >
       {count > 99 ? '99+' : count}
     </motion.span>

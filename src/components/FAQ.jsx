@@ -24,13 +24,13 @@ export default function FAQ() {
                     onClick={() => setOpen(isOpen ? -1 : i)}
                     aria-expanded={isOpen}
                     aria-controls={`faq-${i}`}
-                    className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left font-semibold text-plum"
+                    className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left font-semibold text-jpurple"
                   >
                     {item.q}
                     <motion.span
                       animate={{ rotate: isOpen ? 180 : 0 }}
                       className={`grid h-8 w-8 shrink-0 place-items-center rounded-full ${
-                        isOpen ? 'bg-jc-gradient text-white' : 'bg-lavender text-jpurple'
+                        isOpen ? 'bg-jc-purple text-white' : 'bg-lavender text-jpurple'
                       }`}
                     >
                       <ChevronDown className="h-4 w-4" />

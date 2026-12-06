@@ -69,7 +69,7 @@ export default function Hero() {
               href="#custom"
               whileHover={{ y: -2 }}
               whileTap={{ scale: 0.97 }}
-              className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/60 bg-white/10 px-7 py-3.5 font-semibold text-white backdrop-blur transition hover:bg-white/20 sm:w-auto"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/40 bg-jpurple-deep px-7 py-3.5 font-semibold text-white shadow-glow transition hover:bg-plum sm:w-auto"
             >
               <Gift className="h-4 w-4" /> {t('hero.custom')}
             </motion.a>
