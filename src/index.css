@@ -1,0 +1,76 @@
+@import 'tailwindcss';
+
+/* ── Brand theme ─────────────────────────────────────────────
+   Colours and fonts used across the site. Change them here.   */
+@theme {
+  --color-blush: #fff5fa;
+  --color-lavender: #f3e8ff;
+  --color-jpink: #ff6fb5;
+  --color-jpurple: #8e44ad;
+  --color-plum: #4a1a5c;
+  --color-whatsapp: #25d366;
+
+  --font-sans: 'Poppins', 'Noto Sans Tamil', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Playfair Display', 'Noto Sans Tamil', Georgia, serif;
+  --font-script: 'Great Vibes', cursive;
+
+  --shadow-soft: 0 12px 30px -14px rgb(255 111 181 / 0.45);
+  --shadow-glow: 0 18px 44px -16px rgb(142 68 173 / 0.55);
+}
+
+/* Signature gradient */
+@utility bg-jc-gradient {
+  background-image: linear-gradient(135deg, #ff6fb5, #8e44ad);
+}
+@utility text-jc-gradient {
+  background-image: linear-gradient(135deg, #ff6fb5, #8e44ad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: var(--color-blush);
+  color: var(--color-plum);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  /* never allow sideways scrolling on phones */
+  overflow-x: clip;
+}
+
+/* Tamil script needs a little more breathing room */
+html[lang='ta'] body {
+  line-height: 1.7;
+}
+/* letter-spacing breaks up Tamil letters; uppercase has no effect on Tamil */
+html[lang='ta'] [class*='tracking-'] {
+  letter-spacing: 0;
+}
+
+::selection {
+  background: rgb(255 111 181 / 0.3);
+}
+
+/* Calendar icon in date inputs, tinted purple */
+input[type='date']::-webkit-calendar-picker-indicator {
+  opacity: 0.6;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
